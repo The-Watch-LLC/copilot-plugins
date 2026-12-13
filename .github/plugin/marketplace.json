@@ -1,0 +1,36 @@
+{
+  "name": "the-watch",
+  "owner": {
+    "name": "The Watch LLC"
+  },
+  "metadata": {
+    "description": "First-party (vendor-official) Microsoft, Azure, AWS, Google Cloud and Apple MCP servers for GitHub Copilot across The Watch.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "cloud-docs",
+      "description": "Keyless, read-only documentation MCP servers: Microsoft Learn and AWS Knowledge. Enabled by default through enterprise managed settings and repository settings.",
+      "version": "1.0.0",
+      "source": "./plugins/cloud-docs",
+      "category": "documentation",
+      "keywords": ["mcp", "microsoft", "azure", "aws", "documentation"]
+    },
+    {
+      "name": "cloud-ops",
+      "description": "Opt-in live cloud MCP servers that use your local CLI sign-in: Azure MCP (read-only), AWS MCP Server (read-only), Google Cloud gcloud MCP and NuGet MCP.",
+      "version": "1.0.0",
+      "source": "./plugins/cloud-ops",
+      "category": "cloud",
+      "keywords": ["mcp", "azure", "aws", "google-cloud", "gcloud", "nuget"]
+    },
+    {
+      "name": "apple-xcode",
+      "description": "Opt-in Apple Xcode MCP bridge (xcrun mcpbridge). macOS only; requires Xcode open with Settings > Intelligence > \"Allow External Agents to Use Xcode Tools\" enabled.",
+      "version": "1.0.0",
+      "source": "./plugins/apple-xcode",
+      "category": "apple",
+      "keywords": ["mcp", "apple", "xcode", "swift", "ios", "macos"]
+    }
+  ]
+}

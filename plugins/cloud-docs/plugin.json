@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cloud-docs",
+  "version": "1.0.0",
+  "description": "Keyless, read-only documentation MCP servers from Microsoft (Microsoft Learn) and AWS (AWS Knowledge).",
+  "author": {
+    "name": "The Watch LLC"
+  },
+  "repository": "https://github.com/The-Watch-LLC/copilot-plugins",
+  "keywords": ["mcp", "microsoft", "azure", "aws", "documentation"]
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cloud-ops",
+  "version": "1.0.0",
+  "description": "Opt-in live cloud MCP servers from Microsoft, AWS and Google that use your local CLI sign-in (az, aws, gcloud). Azure and AWS servers run in read-only mode.",
+  "author": {
+    "name": "The Watch LLC"
+  },
+  "repository": "https://github.com/The-Watch-LLC/copilot-plugins",
+  "keywords": ["mcp", "azure", "aws", "google-cloud", "gcloud", "nuget"]
+}

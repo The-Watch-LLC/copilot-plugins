@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "apple-xcode",
+  "version": "1.0.0",
+  "description": "Apple's first-party Xcode MCP bridge (xcrun mcpbridge). macOS only; requires Xcode open with Settings > Intelligence > \"Allow External Agents to Use Xcode Tools\" enabled.",
+  "author": {
+    "name": "The Watch LLC"
+  },
+  "repository": "https://github.com/The-Watch-LLC/copilot-plugins",
+  "keywords": ["mcp", "apple", "xcode", "swift", "ios", "macos"]
+}
